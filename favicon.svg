@@ -1,0 +1,18 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle with gradient -->
+  <circle cx="32" cy="32" r="32" fill="url(#gradient)"/>
+
+  <!-- Letter F in gold -->
+  <path d="M22 18 H42 V24 H28 V30 H38 V36 H28 V46 H22 Z" fill="#d4af37"/>
+
+  <!-- Accent line -->
+  <rect x="20" y="44" width="4" height="8" fill="#b8860b" rx="2"/>
+
+  <!-- Gradients -->
+  <defs>
+    <linearGradient id="gradient" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e3a5f"/>
+      <stop offset="100%" stop-color="#152a45"/>
+    </linearGradient>
+  </defs>
+</svg>
