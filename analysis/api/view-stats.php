@@ -1,6 +1,13 @@
 <?php
-// Password protection
-$correct_password = 'Muilas123'; // Dashboard login password
+require_once __DIR__ . '/env.php';
+
+$correct_password = env_value('STATS_DASHBOARD_PASSWORD', '');
+
+if ($correct_password === '') {
+    http_response_code(500);
+    echo 'Dashboard password is not configured. Set STATS_DASHBOARD_PASSWORD in environment variables.';
+    exit();
+}
 
 session_start();
 

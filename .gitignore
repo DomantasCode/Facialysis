@@ -11,3 +11,16 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Local dependency folders
+analysis-app/node_modules/
+analysis-app/.vite/
+
+# Python virtual environments
+.venv/
+payments-api/.venv/

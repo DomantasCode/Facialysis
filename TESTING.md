@@ -257,7 +257,7 @@ After Vercel deployment:
 
 Once local testing passes all checks:
 
-1. Read `DEPLOYMENT.md`
+1. Read `docs/DEPLOYMENT.md`
 2. Get your Gemini API key
 3. Deploy to Vercel
 4. Test the live version

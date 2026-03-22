@@ -896,7 +896,7 @@ Overall Conversion: 3.4%
 
 ## Troubleshooting
 
-See DEPLOY_TO_HOSTINGER.md for deployment issues.
+See `docs/DEPLOYMENT.md` for deployment issues.
 See DEVELOPER_GUIDE.md for customization issues.
 
 ---
